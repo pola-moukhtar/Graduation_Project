@@ -7,6 +7,5 @@
 - `meeting_notes/`: dated decisions and action records; do not invent dates or attendees.
 - `decisions/`: accepted decisions with context and rationale.
 - `project-management/`: GitHub setup plan, labels, milestones, and initial Issue backlog.
-- `student_resources.md`: currently verified student offers and application links.
 
 Mark unknowns as unknown and distinguish verified facts from recommendations.
