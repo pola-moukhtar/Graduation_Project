@@ -1,0 +1,5 @@
+# Replace placeholders with verified GitHub usernames before relying on CODEOWNERS.
+# @PROJECT_LEADER_USERNAME /
+# @AI_TEAM_USERNAME /AI/
+# @NETWORK_TEAM_USERNAME /Network/
+# @PROJECT_LEADER_USERNAME /docs/

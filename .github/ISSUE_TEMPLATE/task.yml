@@ -1,0 +1,24 @@
+name: Task
+description: Research, implementation, documentation, testing, or integration work
+title: ""
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and objective
+      description: Explain the problem, scope, and expected outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable conditions for completion.
+      value: "- [ ] "
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Link prerequisite issues or write None known.

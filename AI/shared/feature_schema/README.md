@@ -1,0 +1,3 @@
+# Coordinating the feature schema
+
+The CICIDS and Zeek subteams first document source-specific features independently. Propose a common feature only when its semantic definition, type, unit, calculation, time window, and missing-value behavior are documented and comparable. Use `docs/feature_dictionary/feature_dictionary.md` as the shared inventory and `feature_harmonization.md` as the review guide. Mark uncertain mappings as unverified; do not infer them from matching names. Record changes with a schema version and coordinate with Network before declaring a feature live-extractable. This process does not select an ensemble or final integration strategy.

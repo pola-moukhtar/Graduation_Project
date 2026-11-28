@@ -1,0 +1,2 @@
+# Keep runtime dependencies empty until prototype libraries are selected.
+# Add pinned or bounded project dependencies here after documenting the choice.

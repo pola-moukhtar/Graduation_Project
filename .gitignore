@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# Datasets, captures, generated outputs, and models
+AI/*/data/raw/**
+AI/*/data/processed/**
+Network/experiments/data/**
+Network/experiments/output/**
+captures/
+*.pcap
+*.pcapng
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.pt
+*.pth
+*.keras
+*.model
+AI/*/models/**
+!AI/*/models/README.md
+*.log
