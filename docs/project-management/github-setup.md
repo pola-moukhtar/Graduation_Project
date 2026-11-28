@@ -7,7 +7,7 @@
 - Project: `NIDPS Development`, repository-linked board.
 - Teams: `AI Team` and `Network Team`, each with Write access; all eight members need repository access. Project leader is an organization owner or suitably authorized administrator.
 
-No GitHub organization, repository, team, project, issue, label, milestone, invitation, or settings change was made in this workspace: GitHub CLI (`gh`) is unavailable and no remote is configured. Organization creation and membership require an authorized human owner. Once authorized access is available, verify the target before creating the private organization/repository and inviting only supplied, verified usernames.
+The repository already exists at `pola-moukhtar/Graduation_Project` under a personal account. The local scaffold was committed and pushed to its `main` branch. Its current visibility and settings were not confirmed. No organization, team, GitHub Project, issue, label, milestone, invitation, or repository setting was created or changed: GitHub CLI (`gh`) is unavailable, no GitHub management connector is available, and browser automation could not establish the current page safely. Organization creation and membership require an authorized human owner. Use the existing repository as the initial target unless the owner decides to create `NIDPS-Team` and transfer it.
 
 ## Project board
 
